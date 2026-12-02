@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Promises 🤝</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="modal.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">3D Gallery</a>
+        <a href="story.html">Our Story</a>
+        <a href="reasons.html">Why I Love You</a>
+        <a href="promises.html" class="active">Our Promises</a>
+    </nav>
+
+    <main class="page-container">
+        <h1 class="page-title">Our Relationship Promises 🤝</h1>
+
+        <div class="card">
+            <h2>How We Handle Disagreements</h2>
+            <p>Every couple has small misunderstandings, but our love is always bigger than any argument. Whenever we
+                disagree, we promise to listen first, speak gently, and never go to sleep angry.</p>
+            <br>
+            <button class="action-btn" onclick="openModal('guideModal')">📖 Read Our Relationship Peace Guide</button>
+        </div>
+    </main>
+
+    <!-- Pop-up Card with Full Disagreement Guide -->
+    <div id="guideModal" class="modal">
+        <div class="modal-content" style="max-height: 85vh; overflow-y: auto; text-align: left;">
+            <span class="close-btn" onclick="closeModal('guideModal')">&times;</span>
+            <h2 style="text-align: center;">🤝 Relationship Peace Guide</h2>
+
+            <p><strong>Common Causes of Disagreements:</strong></p>
+            <ul style="padding-left: 20px; margin-bottom: 15px; color: #fff0f3;">
+                <li><strong>Poor Communication:</strong> Assumptions and unclear words.</li>
+                <li><strong>Trust & Jealousy:</strong> Doubts or unshared worries.</li>
+                <li><strong>Quality Time:</strong> Feeling ignored when life gets busy.</li>
+                <li><strong>Expectations:</strong> Different views on plans or finances.</li>
+            </ul>
+
+            <p><strong>How We Solve Conflicts Together:</strong></p>
+            <ul style="padding-left: 20px; color: #fff0f3;">
+                <li><strong>Calm Down First:</strong> Pause before speaking in anger.</li>
+                <li><strong>Listen Fully:</strong> Hear each other out without interrupting.</li>
+                <li><strong>Use Gentle Words:</strong> Share feelings calmly without blaming.</li>
+                <li><strong>Apologize Sincerely:</strong> Forgive quickly and choose love first.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

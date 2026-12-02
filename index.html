@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Eudine Edisa ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="modal.css">
+</head>
+
+<body class="home-bg">
+    <nav class="navbar">
+        <a href="index.html" class="active">Home</a>
+        <a href="gallery.html">3D Gallery</a>
+        <a href="story.html">Our Story</a>
+        <a href="reasons.html">Why I Love You</a>
+        <a href="promises.html">Our Promises</a>
+    </nav>
+
+    <main class="hero-container">
+        <div class="glass-hero">
+            <h1>To Eudine Edisa ❤️</h1>
+            <p class="subtitle">My Mrs. Spongebob — A little corner of the internet just for us.</p>
+
+            <div class="button-grid">
+                <button class="action-btn" onclick="openModal('timerModal')">⏳ Our Time Together</button>
+                <button class="action-btn" onclick="openModal('storyModal')">📖 How We Started</button>
+                <button class="action-btn" onclick="openModal('loveModal')">❤️ Why I Love You</button>
+                <button class="action-btn" onclick="openModal('noteModal')">💌 Secret Love Note</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pop-up 1: Live Timer -->
+    <div id="timerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('timerModal')">&times;</span>
+            <h2>⏳ Every Second With You</h2>
+            <p id="live-timer">Calculating our love...</p>
+            <p>Since September 2026, every single day with you has been a blessing.</p>
+        </div>
+    </div>
+
+    <!-- Pop-up 2: How We Started -->
+    <div id="storyModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('storyModal')">&times;</span>
+            <h2>📖 How It All Started</h2>
+            <p><strong>The ODeL Office:</strong> You came in needing help with e-learning without a phone that worked on
+                Chrome. I pitied you and gave you mine—best decision ever.</p>
+            <p><strong>The 2-Week Wait:</strong> You refused me for two whole weeks! I still don't know what made you
+                change your mind, but I'm so glad you did.</p>
+        </div>
+    </div>
+
+    <!-- Pop-up 3: Why I Love You -->
+    <div id="loveModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('loveModal')">&times;</span>
+            <h2>❤️ Why I Love My Mrs. Spongebob</h2>
+            <p>I love your smile that brightens my day, your height, and your amazing body size. Most of all, I love
+                your small, sweet mouth made for kissing.</p>
+        </div>
+    </div>
+
+    <!-- Pop-up 4: Secret Love Note -->
+    <div id="noteModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('noteModal')">&times;</span>
+            <h2>💌 For Mrs. Spongebob</h2>
+            <p id="random-note">Click the button below for a sweet surprise!</p>
+            <button class="action-btn" onclick="showNewNote()">Give Me Another Note</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="timer.js"></script>
+    <script src="notes.js"></script>
+</body>
+
+</html>

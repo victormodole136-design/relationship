@@ -1,0 +1,81 @@
+.dark-bg {
+    background: radial-gradient(circle at center, #2b1025, #0f050d);
+    min-height: 100vh;
+    overflow-x: hidden;
+    text-align: center;
+    color: white;
+}
+
+.gallery-title {
+    margin-top: 40px;
+    font-size: clamp(1.8rem, 4vw, 2.3rem);
+    color: #ff758f;
+}
+
+.gallery-sub {
+    color: #ddd;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.scene {
+    width: 220px;
+    height: 300px;
+    margin: 60px auto;
+    perspective: 1200px;
+}
+
+.carousel {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: spin3D 28s infinite linear;
+}
+
+.carousel:hover {
+    animation-play-state: paused;
+}
+
+.carousel-item {
+    position: absolute;
+    width: 200px;
+    height: 270px;
+    left: 10px;
+    top: 15px;
+    transform: rotateY(calc(var(--i) * 36deg)) translateZ(380px);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid rgba(255, 117, 143, 0.8);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes spin3D {
+    from {
+        transform: rotateY(0deg);
+    }
+
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+/* Fits smoothly on phone screens */
+@media (max-width: 600px) {
+    .scene {
+        width: 140px;
+        height: 200px;
+    }
+
+    .carousel-item {
+        width: 130px;
+        height: 180px;
+        transform: rotateY(calc(var(--i) * 36deg)) translateZ(230px);
+    }
+}
